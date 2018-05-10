@@ -28,7 +28,7 @@ DoPurposeFromDD.MM.YYYYToDD.MM.YYYY
 
 *NOTE!* requires premium account for more than one copy of app
 
-* Clone installed e.g. `DoSmthGreat` app with changing it's name (may be also icon to taste). Format of name:
+* Clone installed e.g. `DoSmthGreat` app with changing it's name (may be also icon to taste)
 
 * Copy folder with needed files (also edit SQLite file)
 
