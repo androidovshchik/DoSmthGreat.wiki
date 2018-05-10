@@ -22,7 +22,7 @@ DoPurposeFromDD.MM.YYYYToDD.MM.YYYY
 
 * [App Cloner](https://play.google.com/store/apps/details?id=com.applisto.appcloner)
 
-#### Customizing with App Cloner
+### Customizing with App Cloner
 
 **App Cloner** is an app for duplicating installed apps
 
