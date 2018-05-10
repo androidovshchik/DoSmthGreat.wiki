@@ -1,7 +1,4 @@
-### Customize app for your next purpose
-
-* In Google Play there is a great app for duplicating installed apps [App Cloner](https://play.google.com/store/apps/details?id=com.applisto.appcloner)
-* Clone installed e.g. `DoExample` app with changing it's name (may be also icon to taste). Format of name:
+### Format of name
 
 ```
 DoPurposeFromDD.MM.YYYYToDD.MM.YYYY
@@ -17,10 +14,24 @@ DoPurposeFromDD.MM.YYYYToDD.MM.YYYY
 >
 > `DD.MM.YYYY` (**required only after keyword**) - the date. Comes with keywords (**From** or **To** which **are not case-sensitive**)
 
+### Three primary ways to customize:
+
+* [From sources](https://github.com/androidovshchik/DoSmthGreat/tree/master/app)
+
+* [AimGenerator](https://github.com/androidovshchik/DoSmthGreat/tree/master/AimGenerator)
+
+* [App Cloner](https://play.google.com/store/apps/details?id=com.applisto.appcloner)
+
+#### Customizing with App Cloner
+
+**App Cloner** is an app for duplicating installed apps
+
+*NOTE!* requires premium account for more than one copy of app
+
+* Clone installed e.g. `DoSmthGreat` app with changing it's name (may be also icon to taste). Format of name:
+
 * Copy folder with needed files (also edit SQLite file)
 
 You are done! :relaxed: 
 
 Launch new app
-
-*NOTE!* if you failed with achievement of purpose then it's better to delete the app and start new. **No fails!** otherwise you will achive nothing
