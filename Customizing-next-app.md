@@ -16,9 +16,7 @@ DoPurposeFromDD.MM.YYYYToDD.MM.YYYY
 
 ### Three primary ways to customize:
 
-* [From sources](https://github.com/androidovshchik/DoSmthGreat/tree/master/app)
-
-* [AimGenerator](https://github.com/androidovshchik/DoSmthGreat/tree/master/AimGenerator)
+* [Aim Generator (from sources)](https://github.com/androidovshchik/DoSmthGreat/tree/master/AimGenerator)
 
 * [App Cloner](https://play.google.com/store/apps/details?id=com.applisto.appcloner)
 
